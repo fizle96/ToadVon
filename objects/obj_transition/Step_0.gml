@@ -1,0 +1,1 @@
+alpha=lerp(alpha,real(fade),0.2);

@@ -1,0 +1,11 @@
+drawing_sprite=false;
+sprite=undefined;
+sprite_subimg=-1;
+sprite_x=0;
+sprite_y=0;
+sprite_xscale=1;
+sprite_yscale=1;
+sprite_angle=0;
+sprite_color=c_white;
+sprite_alpha=1;
+cutscene_proceed();
